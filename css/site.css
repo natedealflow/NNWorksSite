@@ -171,6 +171,8 @@ textarea { min-height: 120px; resize: vertical; }
 /* phone */
 @media (max-width: 700px) {
   .hide-sm { display: none; }
+  nav ul { gap: 0 14px; }
+  nav a { font-size: 14px; }
   .btn { white-space: normal; }
   .sec { padding-bottom: 40px; }
   .hero-visual { padding: 180px 16px 16px; min-height: 0; }
