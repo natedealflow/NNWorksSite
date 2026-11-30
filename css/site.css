@@ -110,6 +110,9 @@ dl.facts dt { font-weight: 600; color: var(--ink-muted); }
 .hero-visual .card { width: 100%; background: rgba(232,234,236,.94); color: #2B3138; box-shadow: 0 12px 32px rgba(20,24,28,.16); border-radius: 16px; gap: 16px; }
 .hero-visual .card .eyebrow, .hero-visual dl.facts dt { color: #545C66; }
 .hero-visual a { color: #2B3138; }
+.hero-visual .card .note, .hero-visual .card .eyebrow.quiet { color: #545C66; }
+.hero-visual .btn-primary { background: #C8501E; border-color: #C8501E; color: #FFFFFF; }
+.hero-visual.short { padding-top: 150px; min-height: 0; }
 .hero-visual .mono { overflow-wrap: normal; white-space: nowrap; }
 
 /* leadership */
