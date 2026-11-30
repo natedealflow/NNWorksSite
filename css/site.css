@@ -115,6 +115,7 @@ dl.facts dt { font-weight: 600; color: var(--ink-muted); }
 .hero-visual .card .note, .hero-visual .card .eyebrow.quiet { color: #545C66; }
 .hero-visual .btn-primary { background: #C8501E; border-color: #C8501E; color: #FFFFFF; }
 .hero-visual.short { padding-top: 150px; min-height: 0; }
+.hero-visual.it { background: linear-gradient(rgba(255,255,255,.38), rgba(255,255,255,.38)), url(/img/hero-servers.jpg) center / cover no-repeat; }
 .hero-visual .mono { overflow-wrap: normal; white-space: nowrap; }
 
 /* leadership */
