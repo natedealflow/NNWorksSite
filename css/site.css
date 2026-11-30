@@ -132,6 +132,13 @@ footer.site img { height: 44px; width: auto; display: block; }
 footer.site .legal { font-size: 14px; line-height: 22px; display: flex; flex-direction: column; gap: 2px; }
 footer.site .legal strong { color: var(--band-ink); font-weight: 600; }
 
+/* owner headshot, used in the contact band and the prime contractor card */
+.face { display: block; width: 132px; height: 176px; object-fit: cover; object-position: center 20%; border-radius: 10px; flex: none; }
+.face.small { width: 72px; height: 72px; object-position: center 12%; }
+.band-person { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; }
+.person { display: flex; gap: 16px; align-items: center; }
+.person p { line-height: 22px; }
+
 /* contact form (home page) */
 .contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px 40px; }
 .contact-intro { display: flex; flex-direction: column; gap: 24px; }
