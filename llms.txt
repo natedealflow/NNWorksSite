@@ -1,0 +1,27 @@
+# Double N Works
+
+> Double N Works, LLC is a Texas small business in Austin, TX, owned and run by a service-disabled Army veteran. It delivers IT services and recurring facility maintenance to federal and Texas public agencies, as a prime contractor on right-sized requirements and as a subcontractor on larger ones.
+
+Key facts:
+
+- Legal name: Double N Works, LLC (Texas LLC, formed October 2026)
+- Owner and point of contact: Nate Niehuus, nate@doublenworks.com, (512) 270-8881
+- Location: Austin, TX
+- UEI: CXVBEBL56JS7. CAGE: 275Y0. SAM.gov registration: active
+- Certification status: service-disabled veteran-owned small business, SBA VetCert certification pending. Texas VetHUB application pending. Texas CMBL vendor 559026, active
+- Primary NAICS: 561210 Facilities Support Services
+- IT NAICS: 541512, 541511, 541513, 541519, 518210. IT PSC: DA01, DD01, DE01, DF01, DJ01, R408
+- Facility NAICS: 561210, 561720, 561730, 561790, 811310, 238220, 238210, 238990. Facility PSC: S216, S201, S208, J041, J045, J061, J042
+- Key IT subcontractor: Fire Lance, LLC, an SBA-certified service-disabled veteran-owned small business in Dripping Springs, TX
+- Double N Works was formed in October 2026 and has no company past performance yet. Past performance shown on the site is the key subcontractor's or the owner's own experience, and is labeled that way.
+
+## Pages
+
+- [Home](https://doublenworks.com/): overview of both service lines, leadership, registration, codes and contact form
+- [IT services](https://doublenworks.com/it-services): systems integration, custom software, software rescue, data migration, managed IT and IT program management, with team past performance
+- [Facility services](https://doublenworks.com/facility-services): facilities support, HVAC and plumbing, electrical, janitorial, grounds and paving, with the owner's facility experience
+
+## Capability statements
+
+- [IT capability statement (PDF)](https://doublenworks.com/DNW-Capability-Statement-IT.pdf)
+- [Facility capability statement (PDF)](https://doublenworks.com/DNW-Capability-Statement.pdf)
