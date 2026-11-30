@@ -95,6 +95,8 @@ nav a[aria-current="page"] { border-bottom-color: var(--safety); }
 .proof { border: 1px solid var(--line); border-top: 3px solid var(--safety); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .result { background: var(--steel); border-radius: 4px; padding: 10px 14px; margin-top: auto; font-weight: 600; }
 .rule { border-top: 3px solid var(--safety); padding-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+/* competency icons: Lucide (lucide.dev), ISC license */
+.rule .ico { width: 28px; height: 28px; color: var(--ink-muted); margin-bottom: 2px; }
 
 .strip { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 14px; line-height: 20px; font-weight: 600; }
 .strip .mono { font-size: 14px; }
