@@ -8,7 +8,7 @@ Key facts:
 - Owner and point of contact: Nate Niehuus, nate@doublenworks.com, (512) 270-8881
 - Location: Austin, TX
 - UEI: CXVBEBL56JS7. CAGE: 275Y0. SAM.gov registration: active
-- Certification status: veteran-owned small business, SBA VetCert pending. Texas VetHUB application pending. Texas CMBL vendor 559026, active
+- Certification status: veteran-owned small business, SBA VetCert pending. Texas VetHUB certified. Texas CMBL vendor 559026, active
 - Primary NAICS: 561210 Facilities Support Services
 - IT NAICS: 541512, 541511, 541513, 541519, 518210. IT PSC: DA01, DD01, DE01, DF01, DJ01, R408
 - Facility NAICS: 561210, 561720, 561730, 561790, 811310, 238220, 238210, 238990. Facility PSC: S216, S201, S208, J041, J045, J061, J042

@@ -178,3 +178,15 @@ textarea { min-height: 120px; resize: vertical; }
   .hero-visual { padding: 180px 16px 16px; min-height: 0; }
   form.contact-form { grid-template-columns: 1fr; }
 }
+
+/* Texas VetHUB Certified Vendor logo (official Comptroller file, never recolor). White plate keeps the navy lettering readable on dark backgrounds. Remove everywhere if certification lapses. */
+.vethub-plate { display: inline-block; flex: none; background: #FFFFFF; border-radius: 8px; padding: 8px; line-height: 0; }
+.vethub-badge { width: 112px; height: auto; display: block; }
+.strip.has-badge { align-items: center; }
+.strip.has-badge .vethub-plate { padding: 0; }
+@media (prefers-color-scheme: dark) { .strip.has-badge .vethub-plate { padding: 8px; } }
+@media (max-width: 700px) { .strip.has-badge .vethub-plate { margin-right: calc(100% - 140px); } }
+footer .vethub-plate { display: inline-block; flex: none; background: #FFFFFF; border-radius: 6px; padding: 6px; line-height: 0; }
+footer.site img.vethub-foot { width: 76px; height: auto; display: block; }
+footer.site .wrap { align-items: center; }
+footer .foot-info { display: flex; gap: 20px; align-items: center; min-width: 0; }
